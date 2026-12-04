@@ -13,9 +13,9 @@ jobs:
     name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
     steps:
-      - uses: athul/waka-readme@master
+      - uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           # API_BASE_URL: https://wakapi.dev/api
           SHOW_TITLE: true
           SECTION_NAME: waka
