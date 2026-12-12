@@ -34,12 +34,11 @@
   <!--START_SECTION:waka-->
 
 ```txt
-From: 03 December 2026 - To: 10 December 2026
+From: 04 December 2026 - To: 11 December 2026
 
-Total Time: 9 hrs 46 mins
+Total Time: 10 hrs 32 mins
 
-Rust         5 hrs 6 mins          █████████▓░░░░░░░░░░░░░░░   39.18 %
-Other        3 hrs 17 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.17 %
+Other        3 hrs 16 mins         ██████░░░░░░░░░░░░░░░░░░░   23.72 %
 ```
 
 <!--END_SECTION:waka-->
