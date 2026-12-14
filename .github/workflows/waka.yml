@@ -24,7 +24,6 @@ jobs:
           SHOW_TIME: true
           SHOW_TOTAL: true
           SHOW_MASKED_TIME: false
-          STOP_AT_OTHER: true
           COMMIT_MESSAGE: "📝 docs(README): Update wakatime graph"
           TARGET_BRANCH: main
           TARGET_PATH: README.md
