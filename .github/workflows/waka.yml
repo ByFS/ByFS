@@ -8,7 +8,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 concurrency:
   group: waka-readme
@@ -67,7 +66,6 @@ jobs:
             echo "failed to create PR" >&2
             exit 1
           fi
-          gh workflow run ci.yml --ref waka-update
           auto=$(gh pr view "$pr" --json autoMergeRequest --jq '.autoMergeRequest != null')
           if [ "$auto" != "true" ]; then
             gh pr merge "$pr" --squash --auto --delete-branch
