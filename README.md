@@ -5,7 +5,7 @@
 
   <!-- https://github.com/antonkomarev/github-profile-views-counter -->
   <div>
-    <img src="https://komarev.com/ghpvc/?username=ByFS&color=0e75b6&style=flat&abbreviated=true">
+    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ByFS&color=0e75b6&style=flat&abbreviated=true">
   </div>
 
   <!-- https://github.com/ryo-ma/github-profile-trophy -->
@@ -13,7 +13,7 @@
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://trophy.ryglcloud.net/?username=ByFS&no-frame=true&column=-1&margin-h=10&margin-w=3&theme=flat&no-bg=true&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC">
       <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=ByFS&no-frame=true&column=-1&margin-h=10&margin-w=3&theme=discord&no-bg=true&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC">
-      <img src="https://trophy.ryglcloud.net/?username=ByFS&no-frame=true&column=-1&margin-h=10&margin-w=3&theme=flat&no-bg=true&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC">
+      <img alt="GitHub trophies" src="https://trophy.ryglcloud.net/?username=ByFS&no-frame=true&column=-1&margin-h=10&margin-w=3&theme=flat&no-bg=true&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC">
     </picture>
   </div>
 
@@ -22,12 +22,12 @@
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=ByFS&show_icons=true&theme=buefy&bg_color=FF000000&hide_border=true">
       <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ByFS&show_icons=true&theme=nightowl&bg_color=FF000000&hide_border=true">
-      <img align="top" src="https://github-stats-extended.vercel.app/api?username=ByFS&show_icons=true&theme=buefy&bg_color=FF000000&hide_border=true">
+      <img align="top" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ByFS&show_icons=true&theme=buefy&bg_color=FF000000&hide_border=true">
     </picture>
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=ByFS&layout=compact&theme=buefy&bg_color=FF000000&hide_border=true&langs_count=8">
       <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=ByFS&layout=compact&theme=nightowl&bg_color=FF000000&hide_border=true&langs_count=8">
-      <img align="top" src="https://github-stats-extended.vercel.app/api/top-langs?username=ByFS&layout=compact&text_color=000000&bg_color=00000000&hide_border=true&langs_count=8">
+      <img align="top" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=ByFS&layout=compact&theme=buefy&bg_color=FF000000&hide_border=true&langs_count=8">
     </picture>
   </div>
 
@@ -52,7 +52,7 @@ TOML         1 hr 11 mins          ██░░░░░░░░░░░░░
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph-iota-lilac.vercel.app/graph?username=ByFS&theme=xcode&bg_color=FF000000&color=000000&hide_border=true">
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-iota-lilac.vercel.app/graph?username=ByFS&theme=xcode&bg_color=FF000000&color=FFFFFF&hide_border=true">
-      <img src="https://github-readme-activity-graph-iota-lilac.vercel.app/graph?username=ByFS&theme=xcode&bg_color=FF000000&color=000000&hide_border=true">
+      <img alt="Activity graph" src="https://github-readme-activity-graph-iota-lilac.vercel.app/graph?username=ByFS&theme=xcode&bg_color=FF000000&color=000000&hide_border=true">
     </picture>
   </div>
 
