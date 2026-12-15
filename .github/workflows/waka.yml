@@ -24,7 +24,7 @@ jobs:
         with:
           fetch-depth: 1
       - name: Reset update branch
-        run: git push origin origin/main:waka-update --force
+        run: git push origin HEAD:refs/heads/waka-update --force
       - uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
