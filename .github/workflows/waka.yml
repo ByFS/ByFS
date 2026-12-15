@@ -7,12 +7,24 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: waka-readme
+  cancel-in-progress: true
 
 jobs:
   update-readme:
     name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+      - name: Reset update branch
+        run: git push origin origin/main:waka-update --force
       - uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
@@ -25,6 +37,38 @@ jobs:
           SHOW_TOTAL: true
           SHOW_MASKED_TIME: false
           COMMIT_MESSAGE: "📝 docs(README): Update wakatime graph"
-          TARGET_BRANCH: main
+          TARGET_BRANCH: waka-update
           TARGET_PATH: README.md
           COMMITTER_NAME: GitHubActionBot
+      - name: Open or merge PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          main_sha=$(git ls-remote origin refs/heads/main | cut -f1)
+          update_sha=$(git ls-remote origin refs/heads/waka-update | cut -f1)
+          pr=$(gh pr list --head waka-update --state open --json number --jq '.[0].number // empty')
+          if [ "$update_sha" = "$main_sha" ]; then
+            if [ -n "$pr" ]; then
+              gh pr close "$pr" --delete-branch
+            fi
+            echo "README unchanged"
+            exit 0
+          fi
+          if [ -z "$pr" ]; then
+            gh pr create \
+              --base main \
+              --head waka-update \
+              --title "📝 docs(README): Update wakatime graph" \
+              --body "Automated waka update"
+            pr=$(gh pr list --head waka-update --state open --json number --jq '.[0].number // empty')
+          fi
+          if [ -z "$pr" ]; then
+            echo "failed to create PR" >&2
+            exit 1
+          fi
+          gh workflow run ci.yml --ref waka-update
+          auto=$(gh pr view "$pr" --json autoMergeRequest --jq '.autoMergeRequest != null')
+          if [ "$auto" != "true" ]; then
+            gh pr merge "$pr" --squash --auto --delete-branch
+          fi
