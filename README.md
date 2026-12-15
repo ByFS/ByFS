@@ -34,15 +34,15 @@
   <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Total Time: 10 hrs 32 mins
+Total Time: 12 hrs 7 mins
 
-Other        3 hrs 16 mins         ██████░░░░░░░░░░░░░░░░░░░   23.72 %
-Rust         3 hrs 16 mins         ██████░░░░░░░░░░░░░░░░░░░   23.68 %
-YAML         2 hrs 33 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.51 %
-Markdown     2 hrs 25 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.60 %
-TOML         1 hr 11 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 %
+Other        3 hrs 53 mins         ██████░░░░░░░░░░░░░░░░░░░   24.33 %
+Rust         3 hrs 16 mins         █████░░░░░░░░░░░░░░░░░░░░   20.42 %
+Markdown     3 hrs 10 mins         █████░░░░░░░░░░░░░░░░░░░░   19.87 %
+YAML         3 hrs 2 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.00 %
+TOML         1 hr 11 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 %
 ```
 
 <!--END_SECTION:waka-->
