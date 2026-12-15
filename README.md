@@ -5,7 +5,7 @@
 
   <!-- https://github.com/antonkomarev/github-profile-views-counter -->
   <div>
-    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ByFS&color=0e75b6&style=flat&abbreviated=true">
+    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ByFS&color=0e75b6&style=flat">
   </div>
 
   <!-- https://github.com/ryo-ma/github-profile-trophy -->
